@@ -21,3 +21,6 @@ Si ya existe ese entorno tenemos varias posibilidades:
  - que nos pasen un servicio que está dentro del entorno: en este caso se recarga el servicio indicado, con las opciones iniciales fusionadas con las nuevas opciones.
 
  -  que no exista el servicio en el entorno: en este caso el comando casca indicando que ya existe un entorno creado y que no se puede alterar. Sería necesario borrarlo con down y volverlo a lanzar.
+
+
+# [Generar binarios](https://github.com/prefapp/puzzle/wiki/Generar-binarios)
